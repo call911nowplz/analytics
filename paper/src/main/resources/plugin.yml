@@ -1,0 +1,19 @@
+name: Analytics
+version: ${version}
+main: net.sapphiremc.analytics.paper.AnalyticsPaperPlugin
+api-version: '1.21'
+authors: [SapphireMC]
+description: Tracks IP joins and re-joins with a privacy-friendly public lookup page.
+load: STARTUP
+folia-supported: false
+
+commands:
+  analytics:
+    description: Manage the Analytics plugin.
+    usage: /<command> <token|stats|reload>
+    aliases: [iplog, anal]
+
+permissions:
+  analytics.admin:
+    description: Use /analytics admin subcommands.
+    default: op

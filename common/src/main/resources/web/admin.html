@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>Staff &middot; Server Analytics</title>
+    <link rel="stylesheet" href="/css/app.css" />
+</head>
+<body>
+    <main class="shell">
+        <header class="hero hero--admin">
+            <h1>Staff dashboard</h1>
+            <p class="tagline">
+                Full IP visibility. Search by username, UUID, or IP address.
+                Your token is stored in this browser only.
+            </p>
+
+            <form id="tokenForm" class="lookup">
+                <input id="tokenInput" type="password" placeholder="Admin token" required />
+                <button type="submit">Save</button>
+            </form>
+
+            <form id="adminSearchForm" class="lookup" hidden>
+                <input id="adminSearchInput" type="text" placeholder="username, UUID, or IP" required />
+                <button type="submit">Search</button>
+            </form>
+        </header>
+
+        <section id="adminResults" class="results"></section>
+
+        <footer class="foot">
+            <a href="/">&larr; Public lookup</a>
+            <button id="logoutBtn" class="link-button" hidden>Forget token</button>
+        </footer>
+    </main>
+
+    <script src="/js/admin.js"></script>
+</body>
+</html>

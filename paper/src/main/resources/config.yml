@@ -1,0 +1,31 @@
+# Friendly name shown in the page header and Discord embeds.
+server-name: "Minecraft Server"
+
+database:
+  # Path is relative to plugins/Analytics/. Use an absolute path to share between platforms.
+  file: "analytics.db"
+
+web:
+  enabled: true
+  bind: "0.0.0.0"
+  port: 8475
+  # Optional. Only used in startup logs.
+  public-base-url: ""
+
+geoip:
+  # Free, no key required. Uses http://ip-api.com (45 requests / minute).
+  enabled: true
+
+discord:
+  # Leave blank to disable. Posts an embed when a player joins from an IP that
+  # already has at least `alt-threshold` linked accounts.
+  webhook-url: ""
+  alt-threshold: 1
+
+admin:
+  # Generated automatically on first run if left blank.
+  # Use /analytics token to view, or paste your own.
+  token: ""
+
+search:
+  limit: 25

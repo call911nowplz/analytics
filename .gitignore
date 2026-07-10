@@ -1,0 +1,10 @@
+.gradle/
+build/
+out/
+.idea/
+*.iml
+.vscode/
+*.log
+*.db
+*.db-journal
+plugins/
